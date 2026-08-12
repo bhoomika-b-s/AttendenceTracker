@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🎓 Attendify</h2>
+        <button id="theme">🌙</button>
+    </header>
+
+    <main>
+
+        <div class="welcome">
+            <div>
+                <p>Welcome back 👋</p>
+                <h1>Attendance Dashboard</h1>
+            </div>
+
+            <input type="date" id="date">
+        </div>
+
+
+        <!-- SUMMARY -->
+
+        <div class="cards">
+
+            <div class="card">
+                <span>👥</span>
+                <h2 id="total">6</h2>
+                <p>Total Students</p>
+            </div>
+
+            <div class="card green">
+                <span>✅</span>
+                <h2 id="present">4</h2>
+                <p>Present</p>
+            </div>
+
+            <div class="card red">
+                <span>❌</span>
+                <h2 id="absent">2</h2>
+                <p>Absent</p>
+            </div>
+
+            <div class="card purple">
+                <span>📊</span>
+                <h2 id="percentage">67%</h2>
+                <p>Attendance</p>
+            </div>
+
+        </div>
+
+
+        <!-- STUDENTS -->
+
+        <section>
+
+            <div class="section-head">
+
+                <div>
+                    <h2>Students</h2>
+                    <p>Mark today's attendance</p>
+                </div>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="🔍 Search student"
+                >
+
+            </div>
+
+
+            <div id="students"></div>
+
+        </section>
+
+    </main>
+
+
+    <div id="toast">Attendance updated ✓</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
